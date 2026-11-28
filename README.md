@@ -4,7 +4,7 @@
 
 # Atividades práticas da disciplina de Estatística e Probabilidade
 
-> Repositório com os trabalhos propostas na disciplina de Estatística e Probabilidade.
+> Repositório com os trabalhos propostos na disciplina de Estatística e Probabilidade.
 
 ## Trabalho
 - [Primeiro Trabalho](trabalho_01)
